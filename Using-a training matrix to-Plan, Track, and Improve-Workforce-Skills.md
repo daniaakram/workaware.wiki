@@ -35,7 +35,7 @@ Organisations may adopt different types of training matrices depending on their 
 ## How to Create and Implement a Training Matrix
 Here is a step‑by‑step process you can follow to create and implement a training matrix at your organisation.
 
-**Step 1:** Identify skills, roles and training requirements: Begin with a Training Needs Analysis (TNA) or review existing role descriptions, skill competency frameworks and regulatory requirements. List out all roles, employees, requisite training courses, certifications, competencies and recurring refresher training. CloudAssess outlines this as the starting point: “conduct a [Training Needs Analysis](https://www.personio.com/hr-lexicon/training-needs-analysis/) … gather information about the capabilities, skills and knowledge of employees.”
+**Step 1:** Identify skills, roles and training requirements: Begin with a Training Needs Analysis (TNA) or review existing role descriptions, skill competency frameworks and regulatory requirements. List out all roles, employees, requisite training courses, certifications, competencies and recurring refresher training. CloudAssess outlines this as the starting point: “conduct a Training Needs Analysis] … gather information about the capabilities, skills and knowledge of employees.”
 
 **Step 2:** Map employees to required training: Set up the matrix structure. On one axis list employees (or roles). On the other axis list all training programmes or certifications. Populate each cell with the training requirement status (e.g., Not Started, In Progress, Completed, Expired). Personio provides the structure as: employee details on one side, training programmes across the top, status in each cell.
 
